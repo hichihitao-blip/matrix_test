@@ -1,0 +1,277 @@
+/* Планшеты (ширина до 1024px) */
+@media screen and (max-width: 1024px) {
+    .container {
+        padding-top: 1em;
+    }
+    
+    .header_with_logo {
+        width: 90%;
+        max-width: 600px;
+        padding-right: 0.5em;
+        margin-bottom: 2em;
+    }
+    
+    .main-info {
+        width: 90%;
+        max-width: 37.5em;
+        gap: 1.25em;
+        margin-bottom: 2em;
+    }
+    
+    .footer-info {
+        width: 90%;
+        max-width: 37.5rem;
+        padding-bottom: 3rem;
+    }
+    
+    .social_support {
+        width: 100%;
+        max-width: 37.5rem;
+    }
+    
+    .footer-description {
+        width: 100%;
+    }
+}
+
+/* Планшеты (ширина до 768px) */
+@media screen and (max-width: 768px) {
+    .header_with_logo {
+        width: 95%;
+        margin-bottom: 1.75em;
+    }
+    
+    .logo-container {
+        width: 180px;
+    }
+    
+    .logo {
+        width: 145px;
+    }
+    
+    .user-account {
+        padding: 0.4em 0.8em;
+        font-size: 13px;
+    }
+    
+    .main-name {
+        font-size: 22px;
+        gap: 0.75em;
+    }
+    
+    .main-name img {
+        width: 32px;
+        height: 32px;
+    }
+    
+    .main-description {
+        font-size: 15px;
+        line-height: 140%;
+    }
+    
+    .points {
+        font-size: 16px;
+    }
+    
+    .score {
+        font-size: 22px;
+    }
+    
+    .button-link_cab {
+        font-size: 16px;
+        padding: 0.875em 1.25em;
+    }
+    
+    .social_support {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .social_support > * {
+        width: 100%;
+    }
+    
+    .support {
+        align-items: flex-start;
+    }
+    
+    .footer-description {
+        font-size: 13px;
+        gap: 1.25em;
+    }
+}
+
+/* Смартфоны (ширина до 480px) */
+@media screen and (max-width: 480px) {
+    .container {
+        padding-top: 0.75em;
+    }
+    
+    .header_with_logo {
+        width: 100%;
+        padding: 0 1em;
+        margin-bottom: 1.5em;
+    }
+    
+    .logo-container {
+        width: 160px;
+    }
+    
+    .logo {
+        width: 130px;
+    }
+    
+    .user-account_text {
+        display: none;
+    }
+    
+    .user-account {
+        padding: 0.5em;
+        background-color: transparent;
+    }
+    
+    .main-info {
+        width: 100%;
+        padding: 0 1em;
+        gap: 1em;
+        margin-bottom: 1.5em;
+    }
+    
+    .main-name {
+        font-size: 20px;
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5em;
+    }
+    
+    .main-name img {
+        width: 28px;
+        height: 28px;
+    }
+    
+    .main-description {
+        font-size: 14px;
+        text-align: center;
+        line-height: 135%;
+    }
+    
+    .main-footer {
+        flex-direction: column;
+        gap: 1em;
+        width: 100%;
+    }
+    
+    .points-bar {
+        width: 100%;
+        max-width: 18em;
+    }
+    
+    .button-link_cab {
+        width: 100%;
+        max-width: 18em;
+        font-size: 16px;
+        padding: 0.75em 1em;
+    }
+    
+    .footer-info {
+        width: 100%;
+        padding: 0 1em 2.5em;
+    }
+    
+    .social_support {
+        width: 100%;
+        gap: 1.25rem;
+    }
+    
+    .social {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .vk-container {
+        margin-top: 0.75rem;
+    }
+    
+    .support {
+        align-items: center;
+        text-align: center;
+    }
+    
+    .support-text {
+        margin-bottom: 0.25rem;
+    }
+    
+    .button-link_sup {
+        width: 100%;
+        max-width: 15em;
+        justify-content: center;
+        font-size: 15px;
+    }
+    
+    .footer-description {
+        font-size: 12px;
+        text-align: center;
+        gap: 1em;
+        margin-top: 1.5rem;
+        line-height: 18px;
+    }
+    
+    .footer-description div {
+        margin-bottom: 0.5em;
+    }
+}
+
+/* Смартфоны (ширина до 360px) */
+@media screen and (max-width: 360px) {
+    .header_with_logo {
+        padding: 0 0.75em;
+    }
+    
+    .logo-container {
+        width: 140px;
+    }
+    
+    .logo {
+        width: 110px;
+    }
+    
+    .main-info {
+        padding: 0 0.75em;
+    }
+    
+    .main-name {
+        font-size: 18px;
+    }
+    
+    .main-description {
+        font-size: 13px;
+    }
+    
+    .points {
+        font-size: 15px;
+    }
+    
+    .score {
+        font-size: 20px;
+    }
+    
+    .footer-info {
+        padding: 0 0.75em 2em;
+    }
+    
+    .social-text,
+    .support-text {
+        font-size: 13px;
+    }
+    
+    .button-link_sup {
+        font-size: 14px;
+        padding: 0.75em 1em;
+    }
+    
+    .footer-description {
+        font-size: 11px;
+    }
+}
